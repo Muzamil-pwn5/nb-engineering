@@ -3,9 +3,9 @@ import { generators } from "./data/catalog.js";
 
 export const serviceSeo = {
   "/services/generator-installation": {
-    title: "Generator Installation in Pakistan | NB Engineering",
+    title: "Generator Installation in Islamabad & Pakistan | NB",
     description:
-      "Generator installation services across Pakistan. Plan loads, site placement, ventilation, exhaust, ATS/AMF connection and commissioning scope.",
+      "Plan generator installation, ATS/AMF connection, exhaust, ventilation and commissioning with NB Engineering for commercial and industrial sites.",
     content: {
       eyebrow: "GENERATOR INSTALLATION",
       heading: "Generator Installation Services in Pakistan",
@@ -22,9 +22,9 @@ export const serviceSeo = {
     },
   },
   "/services/ats-panels": {
-    title: "ATS/AMF Panels in Pakistan | NB Engineering",
+    title: "ATS/AMF Panel Installation in Pakistan | NB",
     description:
-      "Explore ATS/AMF panels for generator systems across Pakistan, matched to utility supply, generator controls, electrical configuration and site load.",
+      "Need an ATS panel for a generator? Plan automatic utility-to-generator transfer, controls, load requirements and installation with NB Engineering.",
     content: {
       eyebrow: "ATS / AMF PANELS",
       heading: "ATS/AMF Panels for Generator Systems",
@@ -39,9 +39,9 @@ export const serviceSeo = {
     },
   },
   "/services/canopy-work": {
-    title: "Generator Canopy Work in Pakistan | NB Engineering",
+    title: "Generator Canopy Fabrication in Pakistan | NB",
     description:
-      "Plan generator canopy fabrication around equipment dimensions, ventilation, exhaust, maintenance access and site conditions across Pakistan.",
+      "Get generator canopy fabrication planned around dimensions, ventilation, exhaust, noise control and maintenance access for your Pakistan site.",
     content: {
       eyebrow: "GENERATOR CANOPY WORK",
       heading: "Generator Canopy Fabrication & Site Planning",
@@ -56,9 +56,9 @@ export const serviceSeo = {
     },
   },
   "/services/generator-maintenance": {
-    title: "Generator Maintenance in Pakistan | NB Engineering",
+    title: "Generator Maintenance & Service in Pakistan | NB",
     description:
-      "Arrange generator inspections and preventive maintenance across Pakistan, planned around the equipment model, operating hours and service needs.",
+      "Keep your generator ready with inspections, preventive maintenance, filters, batteries, cooling checks and service planning from NB Engineering.",
     content: {
       eyebrow: "GENERATOR MAINTENANCE",
       heading: "Generator Maintenance & Inspection",
@@ -73,9 +73,9 @@ export const serviceSeo = {
     },
   },
   "/services/generator-purchase": {
-    title: "Buy a Generator in Pakistan | NB Engineering",
+    title: "Buy a Diesel Generator in Pakistan | NB Engineering",
     description:
-      "Get help planning a generator purchase in Pakistan, from load and kVA requirements to duty, site conditions and installation scope.",
+      "Compare diesel generators by load, kVA, duty, ATS, installation and support. Get practical generator purchase guidance for your Pakistan project.",
     content: {
       eyebrow: "GENERATOR PURCHASE PLANNING",
       heading: "Choose a Generator for Your Requirement",
@@ -90,9 +90,9 @@ export const serviceSeo = {
     },
   },
   "/services/generator-rental": {
-    title: "Generator Rental in Pakistan | NB Engineering",
+    title: "Generator Rental in Islamabad & Pakistan | NB",
     description:
-      "Explore temporary and project-based generator rental across Pakistan. Match capacity, runtime, site access and connection needs to the project.",
+      "Need a rental generator for a project? Match kVA, runtime, delivery access, fuel and connection requirements with NB Engineering.",
     content: {
       eyebrow: "GENERATOR RENTAL",
       heading: "Temporary Generator Rental for Projects",
@@ -107,9 +107,9 @@ export const serviceSeo = {
     },
   },
   "/services/generator-repair": {
-    title: "Generator Repair in Pakistan | NB Engineering",
+    title: "Generator Repair & Troubleshooting in Pakistan | NB",
     description:
-      "Request generator repair and troubleshooting across Pakistan, with fault diagnosis, repair planning and operational checks for generator issues.",
+      "Generator not starting, tripping or showing an alarm? Share the model and symptoms for repair diagnosis and operational checks by NB Engineering.",
     content: {
       eyebrow: "GENERATOR REPAIR",
       heading: "Generator Repair & Troubleshooting",
@@ -124,9 +124,9 @@ export const serviceSeo = {
     },
   },
   "/services/generator-sales": {
-    title: "Generator Sales & Supply in Pakistan | NB Engineering",
+    title: "Diesel Generator Sales & Supply in Pakistan | NB",
     description:
-      "Explore generator sales and supply for commercial, industrial and standby power needs across Pakistan, with options selected for your application.",
+      "Find diesel generators for standby, commercial and industrial power. Compare kVA, specifications, ATS/AMF, installation and support in Pakistan.",
     content: {
       eyebrow: "GENERATOR SALES & SUPPLY",
       heading: "Diesel Generator Sales & Supply",
@@ -143,7 +143,7 @@ export const serviceSeo = {
   "/services/spare-parts": {
     title: "Generator Spare Parts in Pakistan | NB Engineering",
     description:
-      "Find generator spare parts for maintenance and repair across Pakistan. Share the make, model, serial details and part information to check fit.",
+      "Looking for generator parts? Match filters, batteries, belts, sensors and electrical components by make, model and serial number in Pakistan.",
     content: {
       eyebrow: "GENERATOR SPARE PARTS",
       heading: "Generator Parts for Maintenance & Repair",
@@ -169,8 +169,8 @@ export const routeSeo = {
     description: "Explore diesel generator options for standby, commercial and industrial applications. Compare models and discuss your power requirement across Pakistan.",
   },
   "/services": {
-    title: "Generator Services in Pakistan | NB Engineering",
-    description: "Explore generator sales, rental, repair, maintenance, ATS/AMF panels, canopy work and spare parts from NB Engineering.",
+    title: "Generator Services in Islamabad & Pakistan | NB",
+    description: "Generator sales, rental, repair, maintenance, ATS panels, installation, canopy work and spare parts for commercial and industrial sites.",
   },
   "/brands": {
     title: "Generator Brands in Pakistan | NB Engineering",
@@ -181,12 +181,12 @@ export const routeSeo = {
     description: "Contact NB Engineering for generator supply, maintenance, repair, rental, spare parts and ATS/AMF panel enquiries across Pakistan.",
   },
   "/tarnol": {
-    title: "Generator Services in Tarnol, Islamabad | NB Engineering",
-    description: "NB Engineering provides generator sales, rental, installation, repair, maintenance and spare-parts support from Tarnol, Islamabad.",
+    title: "Generator Services in Tarnol, Islamabad | NB",
+    description: "Local generator sales, rental, installation, repair, maintenance, ATS panels and spare-parts support from NB Engineering in Tarnol, Islamabad.",
   },
   "/spare-parts": {
-    title: "Generator Spare Parts & Components in Pakistan | NB Engineering",
-    description: "Explore generator spare parts and replacement components for maintenance and repairs. Share your equipment details with NB Engineering.",
+    title: "Generator Parts & Spare Parts in Pakistan | NB",
+    description: "Find generator parts and replacement components for maintenance or repair. Share the make, model, serial number or part photo with NB Engineering.",
   },
   "/guides": {
     title: "Generator Guides & Practical Advice | NB Engineering",
